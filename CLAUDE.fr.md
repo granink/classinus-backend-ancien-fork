@@ -4,7 +4,7 @@
 
 ## Jamais de tirets doubles ("--") dans un texte AFFICHÉ
 
-le guide de style interdit les "--" (substitut d'em-dash) dans tout texte
+Les "--" (substitut d'em-dash) sont interdits dans tout texte
 qu'un utilisateur ou lui-même voit à l'écran. Concrètement, jamais dans :
 - les messages d'erreur renvoyés par l'API (`erreur_api`, exceptions, etc.)
 - le texte que les outils MCP renvoient à l'IA pour être relayé en chat
@@ -22,7 +22,7 @@ parenthèse, ou reformuler la phrase. Exemple concret corrigé le 20/08/2026 :
 `f"(Source : {nom} -- {url})"` → `f"(Source : {nom}, {url})"`.
 
 Cette règle est un standing instruction : la vérifier avant de livrer tout
-texte destiné à être affiché, et doit être vérifiée avant chaque livraison.
+texte destiné à être affiché.
 
 ## Classinus n'a qu'un seul agent
 
@@ -43,7 +43,7 @@ la main restait en base : bibliothèque et fichiers, jetons Notion et Google,
 temps d'écran, rappels, réponses aux QCM, etc. Google Play et la loi
 tunisienne 2004-63 exigent de supprimer les données liées au compte.
 
-Règle, à appliquer et doit être vérifiée avant chaque livraison : chaque fois qu'on
+Règle, à appliquer sans attendre qu'on la répète : chaque fois qu'on
 crée une table, une colonne ou un fichier de stockage qui contient une
 donnée d'un utilisateur (colonne `user_id`, `owner_id`, `proprietaire_id`,
 `etudiant_id`, `auteur_id`, etc.), dans la même livraison :

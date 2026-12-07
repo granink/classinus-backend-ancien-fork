@@ -4,7 +4,7 @@
 
 ## Never use double hyphens ("--") in user-visible text
 
-the UI copy style guide prohibits double hyphens used as a substitute for an em dash in any text shown to a user. In practice, never use them in:
+Double hyphens used as a substitute for an em dash are prohibited in any text shown to a user. In practice, never use them in:
 - Error messages returned by the API (`erreur_api`, exceptions, etc.).
 - Text returned by MCP tools to the AI for delivery in chat (`core/serveur_mcp_espace.py`, `core/serveur_mcp_generation.py`).
 - Any dynamic label, name, or description stored in the database for display (skills, behaviors, plugins, etc.).
