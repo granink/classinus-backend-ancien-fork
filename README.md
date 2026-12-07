@@ -1,3 +1,5 @@
+> **Archived fork snapshot.** This repository is retained for historical reference and is not the active Classinus Backend source. See the canonical repository: [https://github.com/granink/classinus-backend](https://github.com/granink/classinus-backend).
+
 # Classinus: Backend
 
 [English version] · [Français](README.fr.md)
