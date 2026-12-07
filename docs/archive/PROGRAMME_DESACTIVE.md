@@ -2,7 +2,7 @@
 
 [English version] · [Français](PROGRAMME_DESACTIVE.fr.md)
 
-The class/subject/chapter structure (documents, exercises, exams, plugins, audits, and library classification) has been **disabled and isolated** since 29 August 2026 at Bourama's request.
+The class/subject/chapter structure (documents, exercises, exams, plugins, audits, and library classification) has been **disabled and isolated** since 29 August 2026.
 
 **NEVER REUSE, NEVER RECONNECT, COMPLETELY IGNORE** the contents of `_desactive_programme/`.
 
