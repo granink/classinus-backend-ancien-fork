@@ -6,7 +6,7 @@
 
 The backend for **[Classinus](https://classinus.com)**. This repository exposes the FastAPI API used by the frontend and hosts Classinus AI engines, tools, document processing, and MCP services.
 
-The frontend is maintained separately: [classinus-frontend](https://github.com/petitboura/classinus-frontend).
+The frontend is maintained separately: [classinus-frontend](https://github.com/granink/classinus-frontend).
 
 [Français](README.fr.md)
 
@@ -157,5 +157,5 @@ Full documentation index: [English](docs/README.md) · [Français](docs/README.f
 
 ## Related repositories
 
-- **Frontend:** [petitboura/classinus-frontend](https://github.com/petitboura/classinus-frontend)
-- **Backend, this repository:** [petitboura/classinus-backend](https://github.com/petitboura/classinus-backend)
+- **Frontend:** [granink/classinus-frontend](https://github.com/granink/classinus-frontend)
+- **Backend, this repository:** [granink/classinus-backend](https://github.com/granink/classinus-backend)
