@@ -38,7 +38,6 @@ Central entry point for all Classinus backend documentation. English is the defa
 
 ## Project history and archived work
 
-- [Branch consolidation, 31 October 2026](./project-history/BRANCHES-CONSOLIDATION-2026-10-31.md)
 - [Pedagogical reporting redesign status](./archive/reports/ETAT_SIGNALEMENTS_10-09.md)
 - [Programme feature deactivation](./archive/PROGRAMME_DESACTIVE.md)
 - [Student product project history](./archive/chantier-programme-etudiant.md)
