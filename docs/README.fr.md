@@ -38,7 +38,6 @@ Point d'entrée central de toute la documentation du backend Classinus. L'anglai
 
 ## Historique et travaux archivés
 
-- [Consolidation des branches, 31 octobre 2026](./project-history/BRANCHES-CONSOLIDATION-2026-10-31.fr.md)
 - [État de la refonte des signalements pédagogiques](./archive/reports/ETAT_SIGNALEMENTS_10-09.fr.md)
 - [Désactivation de la fonctionnalité Programme](./archive/PROGRAMME_DESACTIVE.fr.md)
 - [Historique du chantier produit étudiant](./archive/chantier-programme-etudiant.fr.md)
